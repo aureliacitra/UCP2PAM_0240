@@ -2,10 +2,24 @@ package com.example.ternakku.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// Pink (warna utama)
+val PinkPrimary = Color(0xFFD6336C)
+val PinkContainer = Color(0xFFFFD9E3)
+val PinkOnContainer = Color(0xFF3E001D)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// Hijau sage (warna kedua)
+val SageSecondary = Color(0xFF4F7F5C)
+val SageContainer = Color(0xFFD2EBD7)
+val SageOnContainer = Color(0xFF0A2A14)
+
+// Peach (aksen)
+val PeachTertiary = Color(0xFFC8693E)
+val PeachContainer = Color(0xFFFFDBCB)
+val PeachOnContainer = Color(0xFF3A1200)
+
+// Latar dan teks
+val BlushBackground = Color(0xFFFFF8F9)
+val BlushCard = Color(0xFFFCE4EC)
+val InkText = Color(0xFF2B1B20)
+val InkVariant = Color(0xFF52434A)
+val OutlineRose = Color(0xFF85737A)
